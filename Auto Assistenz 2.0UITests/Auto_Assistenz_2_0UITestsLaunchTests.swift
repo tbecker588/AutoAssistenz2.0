@@ -1,13 +1,13 @@
 //
-//  Auto_Assistent_2_0UITestsLaunchTests.swift
-//  Auto Assistent 2.0UITests
+//  Auto_Assistenz_2_0UITestsLaunchTests.swift
+//  Auto Assistenz 2.0UITests
 //
 //  Created by Thomas Becker on 09.04.26.
 //
 
 import XCTest
 
-final class Auto_Assistent_2_0UITestsLaunchTests: XCTestCase {
+final class Auto_Assistenz_2_0UITestsLaunchTests: XCTestCase {
 
     override class var runsForEachTargetApplicationUIConfiguration: Bool {
         true

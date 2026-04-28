@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Auto Assistenz 2.0</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>Auto Assistenz benoetigt Zugriff auf die Kamera, um Fahrzeugfotos direkt aufzunehmen.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Auto Assistenz benoetigt Zugriff auf deine Fotos, um Fahrzeugbilder aus der Galerie auszuwaehlen.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Auto Assistenz moechte Fahrzeugfotos in deiner Fotobibliothek speichern.</string>
+	<key>SUPABASE_URL</key>
+	<string>https://bvmjbobtbxmemuxhutir.supabase.co</string>
+	<key>SUPABASE_ANON_KEY</key>
+	<string>eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJ2bWpib2J0YnhtZW11eGh1dGlyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzU5ODE1NDgsImV4cCI6MjA5MTU1NzU0OH0.ZejnxSExvNSrf4X0Iw5bqLQtP5ZhVtBOLG77CT1DwTQ</string>
+</dict>
+</plist>

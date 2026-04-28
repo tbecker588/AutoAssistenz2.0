@@ -12,50 +12,50 @@
 			containerPortal = 528FD05C2F882CF900EF72D5 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 528FD0632F882CF900EF72D5;
-			remoteInfo = "Auto Assistent 2.0";
+			remoteInfo = "Auto Assistenz 2.0";
 		};
 		528FD0802F882CFA00EF72D5 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 528FD05C2F882CF900EF72D5 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 528FD0632F882CF900EF72D5;
-			remoteInfo = "Auto Assistent 2.0";
+			remoteInfo = "Auto Assistenz 2.0";
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		528FD0642F882CF900EF72D5 /* Auto Assistent 2.0.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Auto Assistent 2.0.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		528FD0752F882CFA00EF72D5 /* Auto Assistent 2.0Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Auto Assistent 2.0Tests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
-		528FD07F2F882CFA00EF72D5 /* Auto Assistent 2.0UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Auto Assistent 2.0UITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		528FD0642F882CF900EF72D5 /* Auto Assistenz 2.0.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Auto Assistenz 2.0.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		528FD0752F882CFA00EF72D5 /* Auto Assistenz 2.0Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Auto Assistenz 2.0Tests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		528FD07F2F882CFA00EF72D5 /* Auto Assistenz 2.0UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Auto Assistenz 2.0UITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		528FD0872F882CFA00EF72D5 /* Exceptions for "Auto Assistent 2.0" folder in "Auto Assistent 2.0" target */ = {
+		528FD0872F882CFA00EF72D5 /* Exceptions for "Auto Assistenz 2.0" folder in "Auto Assistenz 2.0" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 528FD0632F882CF900EF72D5 /* Auto Assistent 2.0 */;
+			target = 528FD0632F882CF900EF72D5 /* Auto Assistenz 2.0 */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		528FD0662F882CF900EF72D5 /* Auto Assistent 2.0 */ = {
+		528FD0662F882CF900EF72D5 /* Auto Assistenz 2.0 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				528FD0872F882CFA00EF72D5 /* Exceptions for "Auto Assistent 2.0" folder in "Auto Assistent 2.0" target */,
+				528FD0872F882CFA00EF72D5 /* Exceptions for "Auto Assistenz 2.0" folder in "Auto Assistenz 2.0" target */,
 			);
-			path = "Auto Assistent 2.0";
+			path = "Auto Assistenz 2.0";
 			sourceTree = "<group>";
 		};
-		528FD0782F882CFA00EF72D5 /* Auto Assistent 2.0Tests */ = {
+		528FD0782F882CFA00EF72D5 /* Auto Assistenz 2.0Tests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "Auto Assistent 2.0Tests";
+			path = "Auto Assistenz 2.0Tests";
 			sourceTree = "<group>";
 		};
-		528FD0822F882CFA00EF72D5 /* Auto Assistent 2.0UITests */ = {
+		528FD0822F882CFA00EF72D5 /* Auto Assistenz 2.0UITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "Auto Assistent 2.0UITests";
+			path = "Auto Assistenz 2.0UITests";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -88,9 +88,9 @@
 		528FD05B2F882CF900EF72D5 = {
 			isa = PBXGroup;
 			children = (
-				528FD0662F882CF900EF72D5 /* Auto Assistent 2.0 */,
-				528FD0782F882CFA00EF72D5 /* Auto Assistent 2.0Tests */,
-				528FD0822F882CFA00EF72D5 /* Auto Assistent 2.0UITests */,
+				528FD0662F882CF900EF72D5 /* Auto Assistenz 2.0 */,
+				528FD0782F882CFA00EF72D5 /* Auto Assistenz 2.0Tests */,
+				528FD0822F882CFA00EF72D5 /* Auto Assistenz 2.0UITests */,
 				528FD0652F882CF900EF72D5 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -98,9 +98,9 @@
 		528FD0652F882CF900EF72D5 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				528FD0642F882CF900EF72D5 /* Auto Assistent 2.0.app */,
-				528FD0752F882CFA00EF72D5 /* Auto Assistent 2.0Tests.xctest */,
-				528FD07F2F882CFA00EF72D5 /* Auto Assistent 2.0UITests.xctest */,
+				528FD0642F882CF900EF72D5 /* Auto Assistenz 2.0.app */,
+				528FD0752F882CFA00EF72D5 /* Auto Assistenz 2.0Tests.xctest */,
+				528FD07F2F882CFA00EF72D5 /* Auto Assistenz 2.0UITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -108,9 +108,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		528FD0632F882CF900EF72D5 /* Auto Assistent 2.0 */ = {
+		528FD0632F882CF900EF72D5 /* Auto Assistenz 2.0 */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 528FD0882F882CFA00EF72D5 /* Build configuration list for PBXNativeTarget "Auto Assistent 2.0" */;
+			buildConfigurationList = 528FD0882F882CFA00EF72D5 /* Build configuration list for PBXNativeTarget "Auto Assistenz 2.0" */;
 			buildPhases = (
 				528FD0602F882CF900EF72D5 /* Sources */,
 				528FD0612F882CF900EF72D5 /* Frameworks */,
@@ -121,18 +121,18 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				528FD0662F882CF900EF72D5 /* Auto Assistent 2.0 */,
+				528FD0662F882CF900EF72D5 /* Auto Assistenz 2.0 */,
 			);
-			name = "Auto Assistent 2.0";
+			name = "Auto Assistenz 2.0";
 			packageProductDependencies = (
 			);
-			productName = "Auto Assistent 2.0";
-			productReference = 528FD0642F882CF900EF72D5 /* Auto Assistent 2.0.app */;
+			productName = "Auto Assistenz 2.0";
+			productReference = 528FD0642F882CF900EF72D5 /* Auto Assistenz 2.0.app */;
 			productType = "com.apple.product-type.application";
 		};
-		528FD0742F882CFA00EF72D5 /* Auto Assistent 2.0Tests */ = {
+		528FD0742F882CFA00EF72D5 /* Auto Assistenz 2.0Tests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 528FD08D2F882CFA00EF72D5 /* Build configuration list for PBXNativeTarget "Auto Assistent 2.0Tests" */;
+			buildConfigurationList = 528FD08D2F882CFA00EF72D5 /* Build configuration list for PBXNativeTarget "Auto Assistenz 2.0Tests" */;
 			buildPhases = (
 				528FD0712F882CFA00EF72D5 /* Sources */,
 				528FD0722F882CFA00EF72D5 /* Frameworks */,
@@ -144,18 +144,18 @@
 				528FD0772F882CFA00EF72D5 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				528FD0782F882CFA00EF72D5 /* Auto Assistent 2.0Tests */,
+				528FD0782F882CFA00EF72D5 /* Auto Assistenz 2.0Tests */,
 			);
-			name = "Auto Assistent 2.0Tests";
+			name = "Auto Assistenz 2.0Tests";
 			packageProductDependencies = (
 			);
-			productName = "Auto Assistent 2.0Tests";
-			productReference = 528FD0752F882CFA00EF72D5 /* Auto Assistent 2.0Tests.xctest */;
+			productName = "Auto Assistenz 2.0Tests";
+			productReference = 528FD0752F882CFA00EF72D5 /* Auto Assistenz 2.0Tests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		528FD07E2F882CFA00EF72D5 /* Auto Assistent 2.0UITests */ = {
+		528FD07E2F882CFA00EF72D5 /* Auto Assistenz 2.0UITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 528FD0902F882CFA00EF72D5 /* Build configuration list for PBXNativeTarget "Auto Assistent 2.0UITests" */;
+			buildConfigurationList = 528FD0902F882CFA00EF72D5 /* Build configuration list for PBXNativeTarget "Auto Assistenz 2.0UITests" */;
 			buildPhases = (
 				528FD07B2F882CFA00EF72D5 /* Sources */,
 				528FD07C2F882CFA00EF72D5 /* Frameworks */,
@@ -167,13 +167,13 @@
 				528FD0812F882CFA00EF72D5 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				528FD0822F882CFA00EF72D5 /* Auto Assistent 2.0UITests */,
+				528FD0822F882CFA00EF72D5 /* Auto Assistenz 2.0UITests */,
 			);
-			name = "Auto Assistent 2.0UITests";
+			name = "Auto Assistenz 2.0UITests";
 			packageProductDependencies = (
 			);
-			productName = "Auto Assistent 2.0UITests";
-			productReference = 528FD07F2F882CFA00EF72D5 /* Auto Assistent 2.0UITests.xctest */;
+			productName = "Auto Assistenz 2.0UITests";
+			productReference = 528FD07F2F882CFA00EF72D5 /* Auto Assistenz 2.0UITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -199,7 +199,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 528FD05F2F882CF900EF72D5 /* Build configuration list for PBXProject "Auto Assistent 2.0" */;
+			buildConfigurationList = 528FD05F2F882CF900EF72D5 /* Build configuration list for PBXProject "Auto Assistenz 2.0" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -213,9 +213,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				528FD0632F882CF900EF72D5 /* Auto Assistent 2.0 */,
-				528FD0742F882CFA00EF72D5 /* Auto Assistent 2.0Tests */,
-				528FD07E2F882CFA00EF72D5 /* Auto Assistent 2.0UITests */,
+				528FD0632F882CF900EF72D5 /* Auto Assistenz 2.0 */,
+				528FD0742F882CFA00EF72D5 /* Auto Assistenz 2.0Tests */,
+				528FD07E2F882CFA00EF72D5 /* Auto Assistenz 2.0UITests */,
 			);
 		};
 /* End PBXProject section */
@@ -271,12 +271,12 @@
 /* Begin PBXTargetDependency section */
 		528FD0772F882CFA00EF72D5 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 528FD0632F882CF900EF72D5 /* Auto Assistent 2.0 */;
+			target = 528FD0632F882CF900EF72D5 /* Auto Assistenz 2.0 */;
 			targetProxy = 528FD0762F882CFA00EF72D5 /* PBXContainerItemProxy */;
 		};
 		528FD0812F882CFA00EF72D5 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 528FD0632F882CF900EF72D5 /* Auto Assistent 2.0 */;
+			target = 528FD0632F882CF900EF72D5 /* Auto Assistenz 2.0 */;
 			targetProxy = 528FD0802F882CFA00EF72D5 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -287,13 +287,16 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = "Auto Assistent 2.0/Auto_Assistent_2_0.entitlements";
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = "Auto Assistenz 2.0/Auto_Assistenz_2_0.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 9PDNW3B5UH;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "Auto Assistent 2.0/Info.plist";
+				INFOPLIST_FILE = "Auto Assistenz 2.0/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Auto Assistenz 2.0";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -304,15 +307,19 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.tbecker5881.Auto-Assistent-2-0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tbecker5881.Auto-Assistenz-2-0";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -321,13 +328,16 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = "Auto Assistent 2.0/Auto_Assistent_2_0.entitlements";
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = "Auto Assistenz 2.0/Auto_Assistenz_2_0.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 9PDNW3B5UH;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "Auto Assistent 2.0/Info.plist";
+				INFOPLIST_FILE = "Auto Assistenz 2.0/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Auto Assistenz 2.0";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -338,15 +348,19 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.tbecker5881.Auto-Assistent-2-0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tbecker5881.Auto-Assistenz-2-0";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -481,7 +495,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.tbecker5881.Auto-Assistent-2-0Tests";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tbecker5881.Auto-Assistenz-2-0Tests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -489,7 +503,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Auto Assistent 2.0.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Auto Assistent 2.0";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Auto Assistenz 2.0.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Auto Assistenz 2.0";
 			};
 			name = Debug;
 		};
@@ -503,7 +517,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.tbecker5881.Auto-Assistent-2-0Tests";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tbecker5881.Auto-Assistenz-2-0Tests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -511,7 +525,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Auto Assistent 2.0.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Auto Assistent 2.0";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Auto Assistenz 2.0.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Auto Assistenz 2.0";
 			};
 			name = Release;
 		};
@@ -523,7 +537,7 @@
 				DEVELOPMENT_TEAM = 9PDNW3B5UH;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.tbecker5881.Auto-Assistent-2-0UITests";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tbecker5881.Auto-Assistenz-2-0UITests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -531,7 +545,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = "Auto Assistent 2.0";
+				TEST_TARGET_NAME = "Auto Assistenz 2.0";
 			};
 			name = Debug;
 		};
@@ -543,7 +557,7 @@
 				DEVELOPMENT_TEAM = 9PDNW3B5UH;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.tbecker5881.Auto-Assistent-2-0UITests";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tbecker5881.Auto-Assistenz-2-0UITests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -551,14 +565,14 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = "Auto Assistent 2.0";
+				TEST_TARGET_NAME = "Auto Assistenz 2.0";
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		528FD05F2F882CF900EF72D5 /* Build configuration list for PBXProject "Auto Assistent 2.0" */ = {
+		528FD05F2F882CF900EF72D5 /* Build configuration list for PBXProject "Auto Assistenz 2.0" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				528FD08B2F882CFA00EF72D5 /* Debug */,
@@ -567,7 +581,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		528FD0882F882CFA00EF72D5 /* Build configuration list for PBXNativeTarget "Auto Assistent 2.0" */ = {
+		528FD0882F882CFA00EF72D5 /* Build configuration list for PBXNativeTarget "Auto Assistenz 2.0" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				528FD0892F882CFA00EF72D5 /* Debug */,
@@ -576,7 +590,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		528FD08D2F882CFA00EF72D5 /* Build configuration list for PBXNativeTarget "Auto Assistent 2.0Tests" */ = {
+		528FD08D2F882CFA00EF72D5 /* Build configuration list for PBXNativeTarget "Auto Assistenz 2.0Tests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				528FD08E2F882CFA00EF72D5 /* Debug */,
@@ -585,7 +599,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		528FD0902F882CFA00EF72D5 /* Build configuration list for PBXNativeTarget "Auto Assistent 2.0UITests" */ = {
+		528FD0902F882CFA00EF72D5 /* Build configuration list for PBXNativeTarget "Auto Assistenz 2.0UITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				528FD0912F882CFA00EF72D5 /* Debug */,
